@@ -143,7 +143,7 @@ def expect_ok(client, command):
     # Wait for the corresponding text response before issuing another command.
     response = read_line(client)
     # Require the exact successful acknowledgement and show the command on failure.
-    assert response == b"OK\r", f"{command!r} returned {response!r}"
+    assert response == f"OK:{command}\r", f"{command!r} returned {response!r}"
 
 
 # TC-06, TC-09 through TC-11, and TC-13 through TC-21 use this common setup sequence.

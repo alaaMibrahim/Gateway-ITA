@@ -1,0 +1,17 @@
+{
+  "name": "mini-app",
+  "version": "1.0.0",
+  "description": "1. `node ../mini-gateway-sim.js`            (gateway, TCP 8020)\r 2. `node backend/server.js`                 (API on http://localhost:3100; env GW_HOST, GW_PORT, PORT)\r 3. open `frontend/index.html` in a browser  (or `npx serve frontend`)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
